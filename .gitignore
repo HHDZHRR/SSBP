@@ -1,0 +1,10 @@
+# Archivos compilados
+*.class
+
+# Carpetas de construcción de NetBeans
+/build/
+/dist/
+/nbproject/private/
+/nbproject/Makefile-*.mk
+/nbproject/Package-*.bash
+build.xml.data.CRC32
